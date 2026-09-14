@@ -468,6 +468,8 @@ export const fetchSiemAlerts = async (): Promise<Alert[]> => {
 	  technique: a.technique,
 	  reasoning: a.reasoning,
 	  recommended_actions: a.recommended_actions,
+	  verdict: a.verdict,
+	  confidence: a.confidence,
 	  _source: 'live'
 	}))
       }
@@ -509,7 +511,9 @@ export const classifyAlert = async (alert: Alert): Promise<Classification> => {
     severity: classification.severity,
     reasoning: classification.reasoning.join(' | '),
     mitre_tactics: classification.technique,
-    recommended_actions: (classification.recommendedActions ?? []).join(' | ')
+    recommended_actions: (classification.recommendedActions ?? []).join(' | '),
+    verdict: classification.verdict,
+    confidence: classification.confidence
   }).catch(err => console.warn('DB save classification failed:', err));
 
   return classification;
@@ -538,7 +542,7 @@ export const generateReport = async (alert: Alert, classification: Classificatio
   return data;
 };
 
-export const saveClassificationToDB = async (payload: { alert_id: string; severity: string; reasoning: string; mitre_tactics: string; recommended_actions?: string }) => {
+export const saveClassificationToDB = async (payload: { alert_id: string; severity: string; reasoning: string; mitre_tactics: string; recommended_actions?: string; verdict?: string; confidence?: string }) => {
   try {
     const res = await fetch(`${BASE_URL}/classifications/save`, {
       method: 'POST',
