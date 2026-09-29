@@ -1,0 +1,13 @@
+[
+  {
+    "scenario_id": "scenario_152_sql_injection_attempt_detected",
+    "ground_truth_verdict": "TRUE POSITIVE",
+    "predicted_verdict": null,
+    "confidence": null,
+    "top_similarity": null,
+    "safety_downgraded": null,
+    "wazuh_level": 12,
+    "_hint_description": "UNION-based SQL injection payload observed.",
+    "error": "500 Server Error: Internal Server Error for url: http://localhost:8000/classify"
+  }
+]

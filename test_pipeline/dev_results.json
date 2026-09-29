@@ -1,0 +1,1602 @@
+[
+  {
+    "scenario_id": "scenario_228_sshd_authentication_success",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "FALSE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.3533099889755249,
+    "safety_downgraded": false,
+    "wazuh_level": 3,
+    "_hint_description": "Normal SSH login from a known internal IP, single attempt."
+  },
+  {
+    "scenario_id": "scenario_063_sshd_authentication_success",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "NEEDS INVESTIGATION",
+    "confidence": "MEDIUM",
+    "top_similarity": 0.3533099889755249,
+    "safety_downgraded": false,
+    "wazuh_level": 3,
+    "_hint_description": "Normal SSH login from a known internal IP, single attempt."
+  },
+  {
+    "scenario_id": "scenario_384_sshd_authentication_success",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "NEEDS INVESTIGATION",
+    "confidence": "MEDIUM",
+    "top_similarity": 0.3533099889755249,
+    "safety_downgraded": false,
+    "wazuh_level": 3,
+    "_hint_description": "Normal SSH login from a known internal IP, single attempt."
+  },
+  {
+    "scenario_id": "scenario_318_package_s_upgraded",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "FALSE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.34007465839385986,
+    "safety_downgraded": false,
+    "wazuh_level": 2,
+    "_hint_description": "Routine scheduled package update."
+  },
+  {
+    "scenario_id": "scenario_254_multiple_ssh_authentication_failures_fol",
+    "ground_truth_verdict": "TRUE POSITIVE",
+    "predicted_verdict": "TRUE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.3779723644256592,
+    "safety_downgraded": false,
+    "wazuh_level": 10,
+    "_hint_description": "SSH brute force succeeded after repeated failures."
+  },
+  {
+    "scenario_id": "scenario_079_sql_injection_attempt_detected",
+    "ground_truth_verdict": "TRUE POSITIVE",
+    "predicted_verdict": "TRUE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.9,
+    "safety_downgraded": false,
+    "wazuh_level": 12,
+    "_hint_description": "UNION-based SQL injection payload observed."
+  },
+  {
+    "scenario_id": "scenario_021_package_s_upgraded",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "FALSE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.34007465839385986,
+    "safety_downgraded": false,
+    "wazuh_level": 2,
+    "_hint_description": "Routine scheduled package update."
+  },
+  {
+    "scenario_id": "scenario_290_ssh_brute_force_attack",
+    "ground_truth_verdict": "TRUE POSITIVE",
+    "predicted_verdict": "TRUE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.9,
+    "safety_downgraded": false,
+    "wazuh_level": 10,
+    "_hint_description": "Sustained failed SSH logins, no success, classic brute force."
+  },
+  {
+    "scenario_id": "scenario_362_low_rate_port_probe_below_typical_scan_t",
+    "ground_truth_verdict": "NEEDS INVESTIGATION",
+    "predicted_verdict": "NEEDS INVESTIGATION",
+    "confidence": "MEDIUM",
+    "top_similarity": 0.3845078945159912,
+    "safety_downgraded": false,
+    "wazuh_level": 5,
+    "_hint_description": "Scan-like pattern but low rate could be benign network tooling."
+  },
+  {
+    "scenario_id": "scenario_260_unauthorized_sudo_attempt_user_not_in_su",
+    "ground_truth_verdict": "TRUE POSITIVE",
+    "predicted_verdict": "TRUE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.44672465324401855,
+    "safety_downgraded": false,
+    "wazuh_level": 13,
+    "_hint_description": "Sudo attempt by a user outside the sudoers policy."
+  },
+  {
+    "scenario_id": "scenario_121_unauthorized_sudo_attempt_user_not_in_su",
+    "ground_truth_verdict": "TRUE POSITIVE",
+    "predicted_verdict": "TRUE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.44672465324401855,
+    "safety_downgraded": false,
+    "wazuh_level": 13,
+    "_hint_description": "Sudo attempt by a user outside the sudoers policy."
+  },
+  {
+    "scenario_id": "scenario_221_single_tcp_connect_monitoring_probe",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "FALSE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.42883002758026123,
+    "safety_downgraded": false,
+    "wazuh_level": 4,
+    "_hint_description": "Single-port connect consistent with a health-check probe, not a scan."
+  },
+  {
+    "scenario_id": "scenario_342_sshd_authentication_success_from_unseen",
+    "ground_truth_verdict": "NEEDS INVESTIGATION",
+    "predicted_verdict": "NEEDS INVESTIGATION",
+    "confidence": "MEDIUM",
+    "top_similarity": 0.34834760427474976,
+    "safety_downgraded": false,
+    "wazuh_level": 7,
+    "_hint_description": "Legitimate account logging in from a previously unseen external IP."
+  },
+  {
+    "scenario_id": "scenario_182_nikto_web_scanner_user_agent_detected",
+    "ground_truth_verdict": "TRUE POSITIVE",
+    "predicted_verdict": "TRUE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.9,
+    "safety_downgraded": false,
+    "wazuh_level": 9,
+    "_hint_description": "Vulnerability scanner user-agent against web app."
+  },
+  {
+    "scenario_id": "scenario_265_successful_sudo_to_root_executed",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "FALSE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.3940502405166626,
+    "safety_downgraded": false,
+    "wazuh_level": 3,
+    "_hint_description": "Routine authorized sudo command by a known user."
+  },
+  {
+    "scenario_id": "scenario_046_ssh_brute_force_attack",
+    "ground_truth_verdict": "TRUE POSITIVE",
+    "predicted_verdict": "TRUE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.9,
+    "safety_downgraded": false,
+    "wazuh_level": 10,
+    "_hint_description": "Sustained failed SSH logins, no success, classic brute force."
+  },
+  {
+    "scenario_id": "scenario_325_successful_sudo_to_root_executed",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "FALSE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.3940502405166626,
+    "safety_downgraded": false,
+    "wazuh_level": 3,
+    "_hint_description": "Routine authorized sudo command by a known user."
+  },
+  {
+    "scenario_id": "scenario_100_cron_job_completed_successfully",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "FALSE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.3295603394508362,
+    "safety_downgraded": false,
+    "wazuh_level": 2,
+    "_hint_description": "Scheduled backup job, no anomaly."
+  },
+  {
+    "scenario_id": "scenario_004_sshd_authentication_success_outside_norm",
+    "ground_truth_verdict": "NEEDS INVESTIGATION",
+    "predicted_verdict": "NEEDS INVESTIGATION",
+    "confidence": "MEDIUM",
+    "top_similarity": 0.3084836006164551,
+    "safety_downgraded": false,
+    "wazuh_level": 6,
+    "_hint_description": "Valid credentials but login timing is anomalous for this user."
+  },
+  {
+    "scenario_id": "scenario_237_low_rate_port_probe_below_typical_scan_t",
+    "ground_truth_verdict": "NEEDS INVESTIGATION",
+    "predicted_verdict": "NEEDS INVESTIGATION",
+    "confidence": "LOW",
+    "top_similarity": 0.3845078945159912,
+    "safety_downgraded": false,
+    "wazuh_level": 5,
+    "_hint_description": "Scan-like pattern but low rate could be benign network tooling."
+  },
+  {
+    "scenario_id": "scenario_038_integrity_checksum_changed_for_a_sensiti",
+    "ground_truth_verdict": "NEEDS INVESTIGATION",
+    "predicted_verdict": "NEEDS INVESTIGATION",
+    "confidence": "LOW",
+    "top_similarity": 0.3614305257797241,
+    "safety_downgraded": false,
+    "wazuh_level": 7,
+    "_hint_description": "Sensitive config file changed with no associated change record."
+  },
+  {
+    "scenario_id": "scenario_158_package_s_upgraded",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "FALSE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.34007465839385986,
+    "safety_downgraded": false,
+    "wazuh_level": 2,
+    "_hint_description": "Routine scheduled package update."
+  },
+  {
+    "scenario_id": "scenario_026_successful_sudo_to_root_executed",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "NEEDS INVESTIGATION",
+    "confidence": "MEDIUM",
+    "top_similarity": 0.3940502405166626,
+    "safety_downgraded": false,
+    "wazuh_level": 3,
+    "_hint_description": "Routine authorized sudo command by a known user."
+  },
+  {
+    "scenario_id": "scenario_151_sql_injection_attempt_detected",
+    "ground_truth_verdict": "TRUE POSITIVE",
+    "predicted_verdict": "TRUE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.9,
+    "safety_downgraded": false,
+    "wazuh_level": 12,
+    "_hint_description": "UNION-based SQL injection payload observed."
+  },
+  {
+    "scenario_id": "scenario_348_single_tcp_connect_monitoring_probe",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "FALSE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.42883002758026123,
+    "safety_downgraded": false,
+    "wazuh_level": 4,
+    "_hint_description": "Single-port connect consistent with a health-check probe, not a scan."
+  },
+  {
+    "scenario_id": "scenario_240_package_s_upgraded",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "FALSE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.34007465839385986,
+    "safety_downgraded": false,
+    "wazuh_level": 2,
+    "_hint_description": "Routine scheduled package update."
+  },
+  {
+    "scenario_id": "scenario_083_successful_sudo_to_root_executed",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "NEEDS INVESTIGATION",
+    "confidence": "MEDIUM",
+    "top_similarity": 0.3940502405166626,
+    "safety_downgraded": false,
+    "wazuh_level": 3,
+    "_hint_description": "Routine authorized sudo command by a known user."
+  },
+  {
+    "scenario_id": "scenario_018_package_s_upgraded",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "FALSE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.34007465839385986,
+    "safety_downgraded": false,
+    "wazuh_level": 2,
+    "_hint_description": "Routine scheduled package update."
+  },
+  {
+    "scenario_id": "scenario_396_successful_sudo_to_root_executed",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "FALSE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.3940502405166626,
+    "safety_downgraded": false,
+    "wazuh_level": 3,
+    "_hint_description": "Routine authorized sudo command by a known user."
+  },
+  {
+    "scenario_id": "scenario_010_ssh_brute_force_attack",
+    "ground_truth_verdict": "TRUE POSITIVE",
+    "predicted_verdict": "TRUE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.9,
+    "safety_downgraded": false,
+    "wazuh_level": 10,
+    "_hint_description": "Sustained failed SSH logins, no success, classic brute force."
+  },
+  {
+    "scenario_id": "scenario_286_single_tcp_connect_monitoring_probe",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "FALSE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.42883002758026123,
+    "safety_downgraded": false,
+    "wazuh_level": 4,
+    "_hint_description": "Single-port connect consistent with a health-check probe, not a scan."
+  },
+  {
+    "scenario_id": "scenario_233_successful_sudo_to_root_executed",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "FALSE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.3940502405166626,
+    "safety_downgraded": false,
+    "wazuh_level": 3,
+    "_hint_description": "Routine authorized sudo command by a known user."
+  },
+  {
+    "scenario_id": "scenario_199_single_tcp_connect_monitoring_probe",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "NEEDS INVESTIGATION",
+    "confidence": "MEDIUM",
+    "top_similarity": 0.42883002758026123,
+    "safety_downgraded": false,
+    "wazuh_level": 4,
+    "_hint_description": "Single-port connect consistent with a health-check probe, not a scan."
+  },
+  {
+    "scenario_id": "scenario_387_integrity_checksum_changed_for_a_sensiti",
+    "ground_truth_verdict": "NEEDS INVESTIGATION",
+    "predicted_verdict": "TRUE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.3614305257797241,
+    "safety_downgraded": false,
+    "wazuh_level": 7,
+    "_hint_description": "Sensitive config file changed with no associated change record."
+  },
+  {
+    "scenario_id": "scenario_034_package_s_upgraded",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "FALSE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.34007465839385986,
+    "safety_downgraded": false,
+    "wazuh_level": 2,
+    "_hint_description": "Routine scheduled package update."
+  },
+  {
+    "scenario_id": "scenario_116_integrity_checksum_changed_for_a_sensiti",
+    "ground_truth_verdict": "NEEDS INVESTIGATION",
+    "predicted_verdict": "NEEDS INVESTIGATION",
+    "confidence": "MEDIUM",
+    "top_similarity": 0.3614305257797241,
+    "safety_downgraded": false,
+    "wazuh_level": 7,
+    "_hint_description": "Sensitive config file changed with no associated change record."
+  },
+  {
+    "scenario_id": "scenario_053_multiple_ssh_authentication_failures_fol",
+    "ground_truth_verdict": "TRUE POSITIVE",
+    "predicted_verdict": "TRUE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.3779723644256592,
+    "safety_downgraded": false,
+    "wazuh_level": 10,
+    "_hint_description": "SSH brute force succeeded after repeated failures."
+  },
+  {
+    "scenario_id": "scenario_005_successful_sudo_to_root_executed",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "FALSE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.3940502405166626,
+    "safety_downgraded": false,
+    "wazuh_level": 3,
+    "_hint_description": "Routine authorized sudo command by a known user."
+  },
+  {
+    "scenario_id": "scenario_007_multiple_ssh_authentication_failures_fol",
+    "ground_truth_verdict": "TRUE POSITIVE",
+    "predicted_verdict": "TRUE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.3779723644256592,
+    "safety_downgraded": false,
+    "wazuh_level": 10,
+    "_hint_description": "SSH brute force succeeded after repeated failures."
+  },
+  {
+    "scenario_id": "scenario_006_single_tcp_connect_monitoring_probe",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "FALSE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.42883002758026123,
+    "safety_downgraded": false,
+    "wazuh_level": 4,
+    "_hint_description": "Single-port connect consistent with a health-check probe, not a scan."
+  },
+  {
+    "scenario_id": "scenario_165_single_tcp_connect_monitoring_probe",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "FALSE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.42883002758026123,
+    "safety_downgraded": false,
+    "wazuh_level": 4,
+    "_hint_description": "Single-port connect consistent with a health-check probe, not a scan."
+  },
+  {
+    "scenario_id": "scenario_062_unauthorized_sudo_attempt_user_not_in_su",
+    "ground_truth_verdict": "TRUE POSITIVE",
+    "predicted_verdict": "TRUE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.44672465324401855,
+    "safety_downgraded": false,
+    "wazuh_level": 13,
+    "_hint_description": "Sudo attempt by a user outside the sudoers policy."
+  },
+  {
+    "scenario_id": "scenario_236_sshd_authentication_success",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "FALSE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.3533099889755249,
+    "safety_downgraded": false,
+    "wazuh_level": 3,
+    "_hint_description": "Normal SSH login from a known internal IP, single attempt."
+  },
+  {
+    "scenario_id": "scenario_337_ssh_brute_force_attack",
+    "ground_truth_verdict": "TRUE POSITIVE",
+    "predicted_verdict": "TRUE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.9,
+    "safety_downgraded": false,
+    "wazuh_level": 10,
+    "_hint_description": "Sustained failed SSH logins, no success, classic brute force."
+  },
+  {
+    "scenario_id": "scenario_074_sshd_authentication_success_outside_norm",
+    "ground_truth_verdict": "NEEDS INVESTIGATION",
+    "predicted_verdict": "NEEDS INVESTIGATION",
+    "confidence": "MEDIUM",
+    "top_similarity": 0.3084836006164551,
+    "safety_downgraded": false,
+    "wazuh_level": 6,
+    "_hint_description": "Valid credentials but login timing is anomalous for this user."
+  },
+  {
+    "scenario_id": "scenario_305_sshd_authentication_success_outside_norm",
+    "ground_truth_verdict": "NEEDS INVESTIGATION",
+    "predicted_verdict": "NEEDS INVESTIGATION",
+    "confidence": "MEDIUM",
+    "top_similarity": 0.3084836006164551,
+    "safety_downgraded": false,
+    "wazuh_level": 6,
+    "_hint_description": "Valid credentials but login timing is anomalous for this user."
+  },
+  {
+    "scenario_id": "scenario_274_successful_sudo_to_root_executed",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "FALSE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.3940502405166626,
+    "safety_downgraded": false,
+    "wazuh_level": 3,
+    "_hint_description": "Routine authorized sudo command by a known user."
+  },
+  {
+    "scenario_id": "scenario_172_cron_job_completed_successfully",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "FALSE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.3295603394508362,
+    "safety_downgraded": false,
+    "wazuh_level": 2,
+    "_hint_description": "Scheduled backup job, no anomaly."
+  },
+  {
+    "scenario_id": "scenario_266_integrity_checksum_changed_for_a_sensiti",
+    "ground_truth_verdict": "NEEDS INVESTIGATION",
+    "predicted_verdict": "TRUE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.3614305257797241,
+    "safety_downgraded": false,
+    "wazuh_level": 7,
+    "_hint_description": "Sensitive config file changed with no associated change record."
+  },
+  {
+    "scenario_id": "scenario_122_package_s_upgraded",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "FALSE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.34007465839385986,
+    "safety_downgraded": false,
+    "wazuh_level": 2,
+    "_hint_description": "Routine scheduled package update."
+  },
+  {
+    "scenario_id": "scenario_015_single_tcp_connect_monitoring_probe",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "FALSE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.42883002758026123,
+    "safety_downgraded": false,
+    "wazuh_level": 4,
+    "_hint_description": "Single-port connect consistent with a health-check probe, not a scan."
+  },
+  {
+    "scenario_id": "scenario_383_sql_injection_attempt_detected",
+    "ground_truth_verdict": "TRUE POSITIVE",
+    "predicted_verdict": "TRUE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.9,
+    "safety_downgraded": false,
+    "wazuh_level": 12,
+    "_hint_description": "UNION-based SQL injection payload observed."
+  },
+  {
+    "scenario_id": "scenario_097_successful_sudo_to_root_executed",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "NEEDS INVESTIGATION",
+    "confidence": "MEDIUM",
+    "top_similarity": 0.3940502405166626,
+    "safety_downgraded": false,
+    "wazuh_level": 3,
+    "_hint_description": "Routine authorized sudo command by a known user."
+  },
+  {
+    "scenario_id": "scenario_319_sshd_authentication_success_outside_norm",
+    "ground_truth_verdict": "NEEDS INVESTIGATION",
+    "predicted_verdict": "NEEDS INVESTIGATION",
+    "confidence": "MEDIUM",
+    "top_similarity": 0.3084836006164551,
+    "safety_downgraded": false,
+    "wazuh_level": 6,
+    "_hint_description": "Valid credentials but login timing is anomalous for this user."
+  },
+  {
+    "scenario_id": "scenario_012_low_rate_port_probe_below_typical_scan_t",
+    "ground_truth_verdict": "NEEDS INVESTIGATION",
+    "predicted_verdict": "NEEDS INVESTIGATION",
+    "confidence": "MEDIUM",
+    "top_similarity": 0.3845078945159912,
+    "safety_downgraded": false,
+    "wazuh_level": 5,
+    "_hint_description": "Scan-like pattern but low rate could be benign network tooling."
+  },
+  {
+    "scenario_id": "scenario_171_low_rate_port_probe_below_typical_scan_t",
+    "ground_truth_verdict": "NEEDS INVESTIGATION",
+    "predicted_verdict": "NEEDS INVESTIGATION",
+    "confidence": "LOW",
+    "top_similarity": 0.3845078945159912,
+    "safety_downgraded": false,
+    "wazuh_level": 5,
+    "_hint_description": "Scan-like pattern but low rate could be benign network tooling."
+  },
+  {
+    "scenario_id": "scenario_282_ssh_brute_force_attack",
+    "ground_truth_verdict": "TRUE POSITIVE",
+    "predicted_verdict": "TRUE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.9,
+    "safety_downgraded": false,
+    "wazuh_level": 10,
+    "_hint_description": "Sustained failed SSH logins, no success, classic brute force."
+  },
+  {
+    "scenario_id": "scenario_069_low_rate_port_probe_below_typical_scan_t",
+    "ground_truth_verdict": "NEEDS INVESTIGATION",
+    "predicted_verdict": "NEEDS INVESTIGATION",
+    "confidence": "MEDIUM",
+    "top_similarity": 0.3845078945159912,
+    "safety_downgraded": false,
+    "wazuh_level": 5,
+    "_hint_description": "Scan-like pattern but low rate could be benign network tooling."
+  },
+  {
+    "scenario_id": "scenario_284_multiple_ssh_authentication_failures_fol",
+    "ground_truth_verdict": "TRUE POSITIVE",
+    "predicted_verdict": "TRUE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.3779723644256592,
+    "safety_downgraded": false,
+    "wazuh_level": 10,
+    "_hint_description": "SSH brute force succeeded after repeated failures."
+  },
+  {
+    "scenario_id": "scenario_139_successful_sudo_to_root_executed",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "FALSE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.3940502405166626,
+    "safety_downgraded": false,
+    "wazuh_level": 3,
+    "_hint_description": "Routine authorized sudo command by a known user."
+  },
+  {
+    "scenario_id": "scenario_057_cron_job_completed_successfully",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "FALSE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.3295603394508362,
+    "safety_downgraded": false,
+    "wazuh_level": 2,
+    "_hint_description": "Scheduled backup job, no anomaly."
+  },
+  {
+    "scenario_id": "scenario_223_sshd_authentication_success",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "FALSE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.3533099889755249,
+    "safety_downgraded": false,
+    "wazuh_level": 3,
+    "_hint_description": "Normal SSH login from a known internal IP, single attempt."
+  },
+  {
+    "scenario_id": "scenario_324_ssh_brute_force_attack",
+    "ground_truth_verdict": "TRUE POSITIVE",
+    "predicted_verdict": "TRUE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.9,
+    "safety_downgraded": false,
+    "wazuh_level": 10,
+    "_hint_description": "Sustained failed SSH logins, no success, classic brute force."
+  },
+  {
+    "scenario_id": "scenario_208_package_s_upgraded",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "FALSE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.34007465839385986,
+    "safety_downgraded": false,
+    "wazuh_level": 2,
+    "_hint_description": "Routine scheduled package update."
+  },
+  {
+    "scenario_id": "scenario_283_sshd_authentication_success",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "FALSE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.3533099889755249,
+    "safety_downgraded": false,
+    "wazuh_level": 3,
+    "_hint_description": "Normal SSH login from a known internal IP, single attempt."
+  },
+  {
+    "scenario_id": "scenario_196_single_tcp_connect_monitoring_probe",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "FALSE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.42883002758026123,
+    "safety_downgraded": false,
+    "wazuh_level": 4,
+    "_hint_description": "Single-port connect consistent with a health-check probe, not a scan."
+  },
+  {
+    "scenario_id": "scenario_235_low_rate_port_probe_below_typical_scan_t",
+    "ground_truth_verdict": "NEEDS INVESTIGATION",
+    "predicted_verdict": "NEEDS INVESTIGATION",
+    "confidence": "LOW",
+    "top_similarity": 0.3845078945159912,
+    "safety_downgraded": false,
+    "wazuh_level": 5,
+    "_hint_description": "Scan-like pattern but low rate could be benign network tooling."
+  },
+  {
+    "scenario_id": "scenario_227_ssh_brute_force_attack",
+    "ground_truth_verdict": "TRUE POSITIVE",
+    "predicted_verdict": "TRUE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.9,
+    "safety_downgraded": false,
+    "wazuh_level": 10,
+    "_hint_description": "Sustained failed SSH logins, no success, classic brute force."
+  },
+  {
+    "scenario_id": "scenario_118_sshd_authentication_success_from_unseen",
+    "ground_truth_verdict": "NEEDS INVESTIGATION",
+    "predicted_verdict": "NEEDS INVESTIGATION",
+    "confidence": "MEDIUM",
+    "top_similarity": 0.34834760427474976,
+    "safety_downgraded": false,
+    "wazuh_level": 7,
+    "_hint_description": "Legitimate account logging in from a previously unseen external IP."
+  },
+  {
+    "scenario_id": "scenario_343_nikto_web_scanner_user_agent_detected",
+    "ground_truth_verdict": "TRUE POSITIVE",
+    "predicted_verdict": "TRUE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.9,
+    "safety_downgraded": false,
+    "wazuh_level": 9,
+    "_hint_description": "Vulnerability scanner user-agent against web app."
+  },
+  {
+    "scenario_id": "scenario_036_single_tcp_connect_monitoring_probe",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "FALSE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.42883002758026123,
+    "safety_downgraded": false,
+    "wazuh_level": 4,
+    "_hint_description": "Single-port connect consistent with a health-check probe, not a scan."
+  },
+  {
+    "scenario_id": "scenario_226_single_tcp_connect_monitoring_probe",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "FALSE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.42883002758026123,
+    "safety_downgraded": false,
+    "wazuh_level": 4,
+    "_hint_description": "Single-port connect consistent with a health-check probe, not a scan."
+  },
+  {
+    "scenario_id": "scenario_370_single_tcp_connect_monitoring_probe",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "FALSE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.42883002758026123,
+    "safety_downgraded": false,
+    "wazuh_level": 4,
+    "_hint_description": "Single-port connect consistent with a health-check probe, not a scan."
+  },
+  {
+    "scenario_id": "scenario_268_sshd_authentication_success",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "FALSE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.3533099889755249,
+    "safety_downgraded": false,
+    "wazuh_level": 3,
+    "_hint_description": "Normal SSH login from a known internal IP, single attempt."
+  },
+  {
+    "scenario_id": "scenario_136_low_rate_port_probe_below_typical_scan_t",
+    "ground_truth_verdict": "NEEDS INVESTIGATION",
+    "predicted_verdict": "NEEDS INVESTIGATION",
+    "confidence": "LOW",
+    "top_similarity": 0.3845078945159912,
+    "safety_downgraded": false,
+    "wazuh_level": 5,
+    "_hint_description": "Scan-like pattern but low rate could be benign network tooling."
+  },
+  {
+    "scenario_id": "scenario_231_sshd_authentication_success",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "NEEDS INVESTIGATION",
+    "confidence": "MEDIUM",
+    "top_similarity": 0.3533099889755249,
+    "safety_downgraded": false,
+    "wazuh_level": 3,
+    "_hint_description": "Normal SSH login from a known internal IP, single attempt."
+  },
+  {
+    "scenario_id": "scenario_394_single_tcp_connect_monitoring_probe",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "NEEDS INVESTIGATION",
+    "confidence": "MEDIUM",
+    "top_similarity": 0.42883002758026123,
+    "safety_downgraded": false,
+    "wazuh_level": 4,
+    "_hint_description": "Single-port connect consistent with a health-check probe, not a scan."
+  },
+  {
+    "scenario_id": "scenario_113_integrity_checksum_changed_for_a_sensiti",
+    "ground_truth_verdict": "NEEDS INVESTIGATION",
+    "predicted_verdict": "TRUE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.3614305257797241,
+    "safety_downgraded": false,
+    "wazuh_level": 7,
+    "_hint_description": "Sensitive config file changed with no associated change record."
+  },
+  {
+    "scenario_id": "scenario_230_sshd_authentication_success",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "FALSE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.3533099889755249,
+    "safety_downgraded": false,
+    "wazuh_level": 3,
+    "_hint_description": "Normal SSH login from a known internal IP, single attempt."
+  },
+  {
+    "scenario_id": "scenario_029_port_scan_detected_nmap_signature",
+    "ground_truth_verdict": "TRUE POSITIVE",
+    "predicted_verdict": "TRUE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.9,
+    "safety_downgraded": false,
+    "wazuh_level": 8,
+    "_hint_description": "Aggressive port scan signature."
+  },
+  {
+    "scenario_id": "scenario_163_single_tcp_connect_monitoring_probe",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "FALSE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.42883002758026123,
+    "safety_downgraded": false,
+    "wazuh_level": 4,
+    "_hint_description": "Single-port connect consistent with a health-check probe, not a scan."
+  },
+  {
+    "scenario_id": "scenario_081_sshd_authentication_success",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "NEEDS INVESTIGATION",
+    "confidence": "MEDIUM",
+    "top_similarity": 0.3533099889755249,
+    "safety_downgraded": false,
+    "wazuh_level": 3,
+    "_hint_description": "Normal SSH login from a known internal IP, single attempt."
+  },
+  {
+    "scenario_id": "scenario_349_unauthorized_sudo_attempt_user_not_in_su",
+    "ground_truth_verdict": "TRUE POSITIVE",
+    "predicted_verdict": "TRUE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.44672465324401855,
+    "safety_downgraded": false,
+    "wazuh_level": 13,
+    "_hint_description": "Sudo attempt by a user outside the sudoers policy."
+  },
+  {
+    "scenario_id": "scenario_150_sshd_authentication_success",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "FALSE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.3533099889755249,
+    "safety_downgraded": false,
+    "wazuh_level": 3,
+    "_hint_description": "Normal SSH login from a known internal IP, single attempt."
+  },
+  {
+    "scenario_id": "scenario_115_integrity_checksum_changed_for_a_sensiti",
+    "ground_truth_verdict": "NEEDS INVESTIGATION",
+    "predicted_verdict": "TRUE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.3614305257797241,
+    "safety_downgraded": false,
+    "wazuh_level": 7,
+    "_hint_description": "Sensitive config file changed with no associated change record."
+  },
+  {
+    "scenario_id": "scenario_285_successful_sudo_to_root_executed",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "FALSE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.3940502405166626,
+    "safety_downgraded": false,
+    "wazuh_level": 3,
+    "_hint_description": "Routine authorized sudo command by a known user."
+  },
+  {
+    "scenario_id": "scenario_354_sshd_authentication_success_outside_norm",
+    "ground_truth_verdict": "NEEDS INVESTIGATION",
+    "predicted_verdict": "NEEDS INVESTIGATION",
+    "confidence": "MEDIUM",
+    "top_similarity": 0.3084836006164551,
+    "safety_downgraded": false,
+    "wazuh_level": 6,
+    "_hint_description": "Valid credentials but login timing is anomalous for this user."
+  },
+  {
+    "scenario_id": "scenario_184_unauthorized_sudo_attempt_user_not_in_su",
+    "ground_truth_verdict": "TRUE POSITIVE",
+    "predicted_verdict": "TRUE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.44672465324401855,
+    "safety_downgraded": false,
+    "wazuh_level": 13,
+    "_hint_description": "Sudo attempt by a user outside the sudoers policy."
+  },
+  {
+    "scenario_id": "scenario_351_multiple_ssh_authentication_failures_fol",
+    "ground_truth_verdict": "TRUE POSITIVE",
+    "predicted_verdict": "TRUE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.3779723644256592,
+    "safety_downgraded": false,
+    "wazuh_level": 10,
+    "_hint_description": "SSH brute force succeeded after repeated failures."
+  },
+  {
+    "scenario_id": "scenario_091_sshd_authentication_success",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "FALSE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.3533099889755249,
+    "safety_downgraded": false,
+    "wazuh_level": 3,
+    "_hint_description": "Normal SSH login from a known internal IP, single attempt."
+  },
+  {
+    "scenario_id": "scenario_314_sshd_authentication_success",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "FALSE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.3533099889755249,
+    "safety_downgraded": false,
+    "wazuh_level": 3,
+    "_hint_description": "Normal SSH login from a known internal IP, single attempt."
+  },
+  {
+    "scenario_id": "scenario_242_unauthorized_sudo_attempt_user_not_in_su",
+    "ground_truth_verdict": "TRUE POSITIVE",
+    "predicted_verdict": "TRUE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.44672465324401855,
+    "safety_downgraded": false,
+    "wazuh_level": 13,
+    "_hint_description": "Sudo attempt by a user outside the sudoers policy."
+  },
+  {
+    "scenario_id": "scenario_106_package_s_upgraded",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "FALSE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.34007465839385986,
+    "safety_downgraded": false,
+    "wazuh_level": 2,
+    "_hint_description": "Routine scheduled package update."
+  },
+  {
+    "scenario_id": "scenario_031_sshd_authentication_success",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "FALSE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.3533099889755249,
+    "safety_downgraded": false,
+    "wazuh_level": 3,
+    "_hint_description": "Normal SSH login from a known internal IP, single attempt."
+  },
+  {
+    "scenario_id": "scenario_355_ssh_brute_force_attack",
+    "ground_truth_verdict": "TRUE POSITIVE",
+    "predicted_verdict": "TRUE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.9,
+    "safety_downgraded": false,
+    "wazuh_level": 10,
+    "_hint_description": "Sustained failed SSH logins, no success, classic brute force."
+  },
+  {
+    "scenario_id": "scenario_129_sshd_authentication_success_from_unseen",
+    "ground_truth_verdict": "NEEDS INVESTIGATION",
+    "predicted_verdict": "NEEDS INVESTIGATION",
+    "confidence": "MEDIUM",
+    "top_similarity": 0.34834760427474976,
+    "safety_downgraded": false,
+    "wazuh_level": 7,
+    "_hint_description": "Legitimate account logging in from a previously unseen external IP."
+  },
+  {
+    "scenario_id": "scenario_048_sshd_authentication_success_from_unseen",
+    "ground_truth_verdict": "NEEDS INVESTIGATION",
+    "predicted_verdict": "NEEDS INVESTIGATION",
+    "confidence": "HIGH",
+    "top_similarity": 0.34834760427474976,
+    "safety_downgraded": true,
+    "wazuh_level": 7,
+    "_hint_description": "Legitimate account logging in from a previously unseen external IP."
+  },
+  {
+    "scenario_id": "scenario_170_port_scan_detected_nmap_signature",
+    "ground_truth_verdict": "TRUE POSITIVE",
+    "predicted_verdict": "TRUE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.9,
+    "safety_downgraded": false,
+    "wazuh_level": 8,
+    "_hint_description": "Aggressive port scan signature."
+  },
+  {
+    "scenario_id": "scenario_127_nikto_web_scanner_user_agent_detected",
+    "ground_truth_verdict": "TRUE POSITIVE",
+    "predicted_verdict": "TRUE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.9,
+    "safety_downgraded": false,
+    "wazuh_level": 9,
+    "_hint_description": "Vulnerability scanner user-agent against web app."
+  },
+  {
+    "scenario_id": "scenario_125_nikto_web_scanner_user_agent_detected",
+    "ground_truth_verdict": "TRUE POSITIVE",
+    "predicted_verdict": "TRUE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.9,
+    "safety_downgraded": false,
+    "wazuh_level": 9,
+    "_hint_description": "Vulnerability scanner user-agent against web app."
+  },
+  {
+    "scenario_id": "scenario_270_sshd_authentication_success",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "FALSE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.3533099889755249,
+    "safety_downgraded": false,
+    "wazuh_level": 3,
+    "_hint_description": "Normal SSH login from a known internal IP, single attempt."
+  },
+  {
+    "scenario_id": "scenario_326_sshd_authentication_success",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "NEEDS INVESTIGATION",
+    "confidence": "MEDIUM",
+    "top_similarity": 0.3533099889755249,
+    "safety_downgraded": false,
+    "wazuh_level": 3,
+    "_hint_description": "Normal SSH login from a known internal IP, single attempt."
+  },
+  {
+    "scenario_id": "scenario_032_multiple_ssh_authentication_failures_fol",
+    "ground_truth_verdict": "TRUE POSITIVE",
+    "predicted_verdict": "TRUE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.3779723644256592,
+    "safety_downgraded": false,
+    "wazuh_level": 10,
+    "_hint_description": "SSH brute force succeeded after repeated failures."
+  },
+  {
+    "scenario_id": "scenario_340_ssh_brute_force_attack",
+    "ground_truth_verdict": "TRUE POSITIVE",
+    "predicted_verdict": "TRUE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.9,
+    "safety_downgraded": false,
+    "wazuh_level": 10,
+    "_hint_description": "Sustained failed SSH logins, no success, classic brute force."
+  },
+  {
+    "scenario_id": "scenario_138_cron_job_completed_successfully",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "FALSE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.3295603394508362,
+    "safety_downgraded": false,
+    "wazuh_level": 2,
+    "_hint_description": "Scheduled backup job, no anomaly."
+  },
+  {
+    "scenario_id": "scenario_159_package_s_upgraded",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "FALSE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.34007465839385986,
+    "safety_downgraded": false,
+    "wazuh_level": 2,
+    "_hint_description": "Routine scheduled package update."
+  },
+  {
+    "scenario_id": "scenario_146_single_tcp_connect_monitoring_probe",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "FALSE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.42883002758026123,
+    "safety_downgraded": false,
+    "wazuh_level": 4,
+    "_hint_description": "Single-port connect consistent with a health-check probe, not a scan."
+  },
+  {
+    "scenario_id": "scenario_177_single_tcp_connect_monitoring_probe",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "FALSE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.42883002758026123,
+    "safety_downgraded": false,
+    "wazuh_level": 4,
+    "_hint_description": "Single-port connect consistent with a health-check probe, not a scan."
+  },
+  {
+    "scenario_id": "scenario_371_successful_sudo_to_root_executed",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "NEEDS INVESTIGATION",
+    "confidence": "MEDIUM",
+    "top_similarity": 0.3940502405166626,
+    "safety_downgraded": false,
+    "wazuh_level": 3,
+    "_hint_description": "Routine authorized sudo command by a known user."
+  },
+  {
+    "scenario_id": "scenario_259_package_s_upgraded",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "FALSE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.34007465839385986,
+    "safety_downgraded": false,
+    "wazuh_level": 2,
+    "_hint_description": "Routine scheduled package update."
+  },
+  {
+    "scenario_id": "scenario_372_low_rate_port_probe_below_typical_scan_t",
+    "ground_truth_verdict": "NEEDS INVESTIGATION",
+    "predicted_verdict": "NEEDS INVESTIGATION",
+    "confidence": "LOW",
+    "top_similarity": 0.3845078945159912,
+    "safety_downgraded": false,
+    "wazuh_level": 5,
+    "_hint_description": "Scan-like pattern but low rate could be benign network tooling."
+  },
+  {
+    "scenario_id": "scenario_183_single_tcp_connect_monitoring_probe",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "FALSE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.42883002758026123,
+    "safety_downgraded": false,
+    "wazuh_level": 4,
+    "_hint_description": "Single-port connect consistent with a health-check probe, not a scan."
+  },
+  {
+    "scenario_id": "scenario_292_integrity_checksum_changed_for_a_sensiti",
+    "ground_truth_verdict": "NEEDS INVESTIGATION",
+    "predicted_verdict": "TRUE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.3614305257797241,
+    "safety_downgraded": false,
+    "wazuh_level": 7,
+    "_hint_description": "Sensitive config file changed with no associated change record."
+  },
+  {
+    "scenario_id": "scenario_277_integrity_checksum_changed_for_a_sensiti",
+    "ground_truth_verdict": "NEEDS INVESTIGATION",
+    "predicted_verdict": "TRUE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.3614305257797241,
+    "safety_downgraded": false,
+    "wazuh_level": 7,
+    "_hint_description": "Sensitive config file changed with no associated change record."
+  },
+  {
+    "scenario_id": "scenario_252_sql_injection_attempt_detected",
+    "ground_truth_verdict": "TRUE POSITIVE",
+    "predicted_verdict": "TRUE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.9,
+    "safety_downgraded": false,
+    "wazuh_level": 12,
+    "_hint_description": "UNION-based SQL injection payload observed."
+  },
+  {
+    "scenario_id": "scenario_033_sshd_authentication_success_outside_norm",
+    "ground_truth_verdict": "NEEDS INVESTIGATION",
+    "predicted_verdict": "NEEDS INVESTIGATION",
+    "confidence": "MEDIUM",
+    "top_similarity": 0.3084836006164551,
+    "safety_downgraded": false,
+    "wazuh_level": 6,
+    "_hint_description": "Valid credentials but login timing is anomalous for this user."
+  },
+  {
+    "scenario_id": "scenario_211_cron_job_completed_successfully",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "FALSE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.3295603394508362,
+    "safety_downgraded": false,
+    "wazuh_level": 2,
+    "_hint_description": "Scheduled backup job, no anomaly."
+  },
+  {
+    "scenario_id": "scenario_160_low_rate_port_probe_below_typical_scan_t",
+    "ground_truth_verdict": "NEEDS INVESTIGATION",
+    "predicted_verdict": "NEEDS INVESTIGATION",
+    "confidence": "MEDIUM",
+    "top_similarity": 0.3845078945159912,
+    "safety_downgraded": false,
+    "wazuh_level": 5,
+    "_hint_description": "Scan-like pattern but low rate could be benign network tooling."
+  },
+  {
+    "scenario_id": "scenario_397_package_s_upgraded",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "FALSE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.34007465839385986,
+    "safety_downgraded": false,
+    "wazuh_level": 2,
+    "_hint_description": "Routine scheduled package update."
+  },
+  {
+    "scenario_id": "scenario_311_syn_flood_detected",
+    "ground_truth_verdict": "TRUE POSITIVE",
+    "predicted_verdict": "TRUE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.9,
+    "safety_downgraded": false,
+    "wazuh_level": 12,
+    "_hint_description": "SYN flood pattern, high packet rate, no handshakes."
+  },
+  {
+    "scenario_id": "scenario_375_successful_sudo_to_root_executed",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "FALSE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.3940502405166626,
+    "safety_downgraded": false,
+    "wazuh_level": 3,
+    "_hint_description": "Routine authorized sudo command by a known user."
+  },
+  {
+    "scenario_id": "scenario_024_sql_injection_attempt_detected",
+    "ground_truth_verdict": "TRUE POSITIVE",
+    "predicted_verdict": "TRUE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.9,
+    "safety_downgraded": false,
+    "wazuh_level": 12,
+    "_hint_description": "UNION-based SQL injection payload observed."
+  },
+  {
+    "scenario_id": "scenario_077_successful_sudo_to_root_executed",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "FALSE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.3940502405166626,
+    "safety_downgraded": false,
+    "wazuh_level": 3,
+    "_hint_description": "Routine authorized sudo command by a known user."
+  },
+  {
+    "scenario_id": "scenario_330_sshd_authentication_success",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "FALSE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.3533099889755249,
+    "safety_downgraded": false,
+    "wazuh_level": 3,
+    "_hint_description": "Normal SSH login from a known internal IP, single attempt."
+  },
+  {
+    "scenario_id": "scenario_201_multiple_ssh_authentication_failures_fol",
+    "ground_truth_verdict": "TRUE POSITIVE",
+    "predicted_verdict": "TRUE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.3779723644256592,
+    "safety_downgraded": false,
+    "wazuh_level": 10,
+    "_hint_description": "SSH brute force succeeded after repeated failures."
+  },
+  {
+    "scenario_id": "scenario_239_unauthorized_sudo_attempt_user_not_in_su",
+    "ground_truth_verdict": "TRUE POSITIVE",
+    "predicted_verdict": "TRUE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.44672465324401855,
+    "safety_downgraded": false,
+    "wazuh_level": 13,
+    "_hint_description": "Sudo attempt by a user outside the sudoers policy."
+  },
+  {
+    "scenario_id": "scenario_312_ssh_brute_force_attack",
+    "ground_truth_verdict": "TRUE POSITIVE",
+    "predicted_verdict": "TRUE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.9,
+    "safety_downgraded": false,
+    "wazuh_level": 10,
+    "_hint_description": "Sustained failed SSH logins, no success, classic brute force."
+  },
+  {
+    "scenario_id": "scenario_206_sshd_authentication_success_from_unseen",
+    "ground_truth_verdict": "NEEDS INVESTIGATION",
+    "predicted_verdict": "NEEDS INVESTIGATION",
+    "confidence": "MEDIUM",
+    "top_similarity": 0.34834760427474976,
+    "safety_downgraded": false,
+    "wazuh_level": 7,
+    "_hint_description": "Legitimate account logging in from a previously unseen external IP."
+  },
+  {
+    "scenario_id": "scenario_393_sshd_authentication_success",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "FALSE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.3533099889755249,
+    "safety_downgraded": false,
+    "wazuh_level": 3,
+    "_hint_description": "Normal SSH login from a known internal IP, single attempt."
+  },
+  {
+    "scenario_id": "scenario_072_sql_injection_attempt_detected",
+    "ground_truth_verdict": "TRUE POSITIVE",
+    "predicted_verdict": "TRUE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.9,
+    "safety_downgraded": false,
+    "wazuh_level": 12,
+    "_hint_description": "UNION-based SQL injection payload observed."
+  },
+  {
+    "scenario_id": "scenario_186_sshd_authentication_success",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "TRUE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.3533099889755249,
+    "safety_downgraded": false,
+    "wazuh_level": 3,
+    "_hint_description": "Normal SSH login from a known internal IP, single attempt."
+  },
+  {
+    "scenario_id": "scenario_017_single_tcp_connect_monitoring_probe",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "FALSE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.42883002758026123,
+    "safety_downgraded": false,
+    "wazuh_level": 4,
+    "_hint_description": "Single-port connect consistent with a health-check probe, not a scan."
+  },
+  {
+    "scenario_id": "scenario_374_sshd_authentication_success_from_unseen",
+    "ground_truth_verdict": "NEEDS INVESTIGATION",
+    "predicted_verdict": "NEEDS INVESTIGATION",
+    "confidence": "MEDIUM",
+    "top_similarity": 0.34834760427474976,
+    "safety_downgraded": false,
+    "wazuh_level": 7,
+    "_hint_description": "Legitimate account logging in from a previously unseen external IP."
+  },
+  {
+    "scenario_id": "scenario_148_cron_job_completed_successfully",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "FALSE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.3295603394508362,
+    "safety_downgraded": false,
+    "wazuh_level": 2,
+    "_hint_description": "Scheduled backup job, no anomaly."
+  },
+  {
+    "scenario_id": "scenario_154_ssh_brute_force_attack",
+    "ground_truth_verdict": "TRUE POSITIVE",
+    "predicted_verdict": "TRUE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.9,
+    "safety_downgraded": false,
+    "wazuh_level": 10,
+    "_hint_description": "Sustained failed SSH logins, no success, classic brute force."
+  },
+  {
+    "scenario_id": "scenario_294_syn_flood_detected",
+    "ground_truth_verdict": "TRUE POSITIVE",
+    "predicted_verdict": "TRUE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.9,
+    "safety_downgraded": false,
+    "wazuh_level": 12,
+    "_hint_description": "SYN flood pattern, high packet rate, no handshakes."
+  },
+  {
+    "scenario_id": "scenario_203_sshd_authentication_success",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "NEEDS INVESTIGATION",
+    "confidence": "MEDIUM",
+    "top_similarity": 0.3533099889755249,
+    "safety_downgraded": false,
+    "wazuh_level": 3,
+    "_hint_description": "Normal SSH login from a known internal IP, single attempt."
+  },
+  {
+    "scenario_id": "scenario_323_port_scan_detected_nmap_signature",
+    "ground_truth_verdict": "TRUE POSITIVE",
+    "predicted_verdict": "TRUE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.9,
+    "safety_downgraded": false,
+    "wazuh_level": 8,
+    "_hint_description": "Aggressive port scan signature."
+  },
+  {
+    "scenario_id": "scenario_164_single_tcp_connect_monitoring_probe",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "FALSE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.42883002758026123,
+    "safety_downgraded": false,
+    "wazuh_level": 4,
+    "_hint_description": "Single-port connect consistent with a health-check probe, not a scan."
+  },
+  {
+    "scenario_id": "scenario_224_sshd_authentication_success_outside_norm",
+    "ground_truth_verdict": "NEEDS INVESTIGATION",
+    "predicted_verdict": "NEEDS INVESTIGATION",
+    "confidence": "MEDIUM",
+    "top_similarity": 0.3084836006164551,
+    "safety_downgraded": false,
+    "wazuh_level": 6,
+    "_hint_description": "Valid credentials but login timing is anomalous for this user."
+  },
+  {
+    "scenario_id": "scenario_173_sshd_authentication_success_from_unseen",
+    "ground_truth_verdict": "NEEDS INVESTIGATION",
+    "predicted_verdict": "NEEDS INVESTIGATION",
+    "confidence": "HIGH",
+    "top_similarity": 0.34834760427474976,
+    "safety_downgraded": true,
+    "wazuh_level": 7,
+    "_hint_description": "Legitimate account logging in from a previously unseen external IP."
+  },
+  {
+    "scenario_id": "scenario_040_multiple_ssh_authentication_failures_fol",
+    "ground_truth_verdict": "TRUE POSITIVE",
+    "predicted_verdict": "TRUE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.3779723644256592,
+    "safety_downgraded": false,
+    "wazuh_level": 10,
+    "_hint_description": "SSH brute force succeeded after repeated failures."
+  },
+  {
+    "scenario_id": "scenario_395_sshd_authentication_success",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "NEEDS INVESTIGATION",
+    "confidence": "MEDIUM",
+    "top_similarity": 0.3533099889755249,
+    "safety_downgraded": false,
+    "wazuh_level": 3,
+    "_hint_description": "Normal SSH login from a known internal IP, single attempt."
+  },
+  {
+    "scenario_id": "scenario_061_unauthorized_sudo_attempt_user_not_in_su",
+    "ground_truth_verdict": "TRUE POSITIVE",
+    "predicted_verdict": "TRUE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.44672465324401855,
+    "safety_downgraded": false,
+    "wazuh_level": 13,
+    "_hint_description": "Sudo attempt by a user outside the sudoers policy."
+  },
+  {
+    "scenario_id": "scenario_238_sshd_authentication_success_outside_norm",
+    "ground_truth_verdict": "NEEDS INVESTIGATION",
+    "predicted_verdict": "NEEDS INVESTIGATION",
+    "confidence": "MEDIUM",
+    "top_similarity": 0.3084836006164551,
+    "safety_downgraded": false,
+    "wazuh_level": 6,
+    "_hint_description": "Valid credentials but login timing is anomalous for this user."
+  },
+  {
+    "scenario_id": "scenario_234_sql_injection_attempt_detected",
+    "ground_truth_verdict": "TRUE POSITIVE",
+    "predicted_verdict": "TRUE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.9,
+    "safety_downgraded": false,
+    "wazuh_level": 12,
+    "_hint_description": "UNION-based SQL injection payload observed."
+  },
+  {
+    "scenario_id": "scenario_320_sshd_authentication_success_from_unseen",
+    "ground_truth_verdict": "NEEDS INVESTIGATION",
+    "predicted_verdict": "NEEDS INVESTIGATION",
+    "confidence": "MEDIUM",
+    "top_similarity": 0.34834760427474976,
+    "safety_downgraded": false,
+    "wazuh_level": 7,
+    "_hint_description": "Legitimate account logging in from a previously unseen external IP."
+  },
+  {
+    "scenario_id": "scenario_059_package_s_upgraded",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "FALSE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.34007465839385986,
+    "safety_downgraded": false,
+    "wazuh_level": 2,
+    "_hint_description": "Routine scheduled package update."
+  },
+  {
+    "scenario_id": "scenario_360_single_tcp_connect_monitoring_probe",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "FALSE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.42883002758026123,
+    "safety_downgraded": false,
+    "wazuh_level": 4,
+    "_hint_description": "Single-port connect consistent with a health-check probe, not a scan."
+  },
+  {
+    "scenario_id": "scenario_316_cron_job_completed_successfully",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "FALSE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.3295603394508362,
+    "safety_downgraded": false,
+    "wazuh_level": 2,
+    "_hint_description": "Scheduled backup job, no anomaly."
+  },
+  {
+    "scenario_id": "scenario_295_cron_job_completed_successfully",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "FALSE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.3295603394508362,
+    "safety_downgraded": false,
+    "wazuh_level": 2,
+    "_hint_description": "Scheduled backup job, no anomaly."
+  },
+  {
+    "scenario_id": "scenario_289_successful_sudo_to_root_executed",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "FALSE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.3940502405166626,
+    "safety_downgraded": false,
+    "wazuh_level": 3,
+    "_hint_description": "Routine authorized sudo command by a known user."
+  },
+  {
+    "scenario_id": "scenario_161_sshd_authentication_success_outside_norm",
+    "ground_truth_verdict": "NEEDS INVESTIGATION",
+    "predicted_verdict": "NEEDS INVESTIGATION",
+    "confidence": "MEDIUM",
+    "top_similarity": 0.3084836006164551,
+    "safety_downgraded": false,
+    "wazuh_level": 6,
+    "_hint_description": "Valid credentials but login timing is anomalous for this user."
+  },
+  {
+    "scenario_id": "scenario_328_multiple_ssh_authentication_failures_fol",
+    "ground_truth_verdict": "TRUE POSITIVE",
+    "predicted_verdict": "TRUE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.3779723644256592,
+    "safety_downgraded": false,
+    "wazuh_level": 10,
+    "_hint_description": "SSH brute force succeeded after repeated failures."
+  },
+  {
+    "scenario_id": "scenario_051_integrity_checksum_changed_for_a_sensiti",
+    "ground_truth_verdict": "NEEDS INVESTIGATION",
+    "predicted_verdict": "NEEDS INVESTIGATION",
+    "confidence": "MEDIUM",
+    "top_similarity": 0.3614305257797241,
+    "safety_downgraded": false,
+    "wazuh_level": 7,
+    "_hint_description": "Sensitive config file changed with no associated change record."
+  },
+  {
+    "scenario_id": "scenario_255_single_tcp_connect_monitoring_probe",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "FALSE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.42883002758026123,
+    "safety_downgraded": false,
+    "wazuh_level": 4,
+    "_hint_description": "Single-port connect consistent with a health-check probe, not a scan."
+  },
+  {
+    "scenario_id": "scenario_313_successful_sudo_to_root_executed",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "NEEDS INVESTIGATION",
+    "confidence": "MEDIUM",
+    "top_similarity": 0.3940502405166626,
+    "safety_downgraded": false,
+    "wazuh_level": 3,
+    "_hint_description": "Routine authorized sudo command by a known user."
+  },
+  {
+    "scenario_id": "scenario_126_cron_job_completed_successfully",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "FALSE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.3295603394508362,
+    "safety_downgraded": false,
+    "wazuh_level": 2,
+    "_hint_description": "Scheduled backup job, no anomaly."
+  },
+  {
+    "scenario_id": "scenario_044_nikto_web_scanner_user_agent_detected",
+    "ground_truth_verdict": "TRUE POSITIVE",
+    "predicted_verdict": "TRUE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.9,
+    "safety_downgraded": false,
+    "wazuh_level": 9,
+    "_hint_description": "Vulnerability scanner user-agent against web app."
+  },
+  {
+    "scenario_id": "scenario_014_single_tcp_connect_monitoring_probe",
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "predicted_verdict": "FALSE POSITIVE",
+    "confidence": "HIGH",
+    "top_similarity": 0.42883002758026123,
+    "safety_downgraded": false,
+    "wazuh_level": 4,
+    "_hint_description": "Single-port connect consistent with a health-check probe, not a scan."
+  }
+]
