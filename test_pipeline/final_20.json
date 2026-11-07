@@ -1,0 +1,1558 @@
+[
+  {
+    "id": "scenario_288_ssh_brute_force_attack",
+    "alert": {
+      "timestamp": "2026-09-15T11:19:25.416+0000",
+      "rule": {
+        "level": 10,
+        "description": "SSH brute force attack.",
+        "id": "5712",
+        "mitre": {
+          "id": [
+            "T1110.001"
+          ],
+          "tactic": [
+            "Credential Access"
+          ],
+          "technique": [
+            "Brute Force: Password Guessing"
+          ]
+        },
+        "firedtimes": 99,
+        "mail": false,
+        "groups": [
+          "authentication_failures",
+          "syslog",
+          "sshd"
+        ],
+        "pci_dss": [
+          "10.2.5",
+          "10.2.2",
+          "10.6.1"
+        ],
+        "gpg13": [
+          "7.6",
+          "7.8",
+          "7.13"
+        ],
+        "gdpr": [
+          "IV_32.2"
+        ],
+        "hipaa": [
+          "164.312.b"
+        ],
+        "nist_800_53": [
+          "AU.14",
+          "AC.7",
+          "AC.6"
+        ],
+        "tsc": [
+          "CC6.8",
+          "CC7.2",
+          "CC7.3"
+        ]
+      },
+      "agent": {
+        "id": "001",
+        "name": "wazuh-server",
+        "ip": "192.168.80.1"
+      },
+      "manager": {
+        "name": "wazuh.manager"
+      },
+      "id": "1716205010.80244",
+      "full_log": "sshd[2731]: Failed password for admin from 52.228.249.134 port 11796 ssh2",
+      "predecoder": {
+        "program_name": "sshd",
+        "timestamp": "2026-09-16T21:52:02.462+0000"
+      },
+      "decoder": {
+        "parent": "sshd",
+        "name": "sshd"
+      },
+      "data": {
+        "srcip": "52.228.249.134",
+        "dstuser": "admin",
+        "attempts": 99
+      },
+      "location": "/var/log/auth.log"
+    },
+    "ground_truth_verdict": "TRUE POSITIVE",
+    "_hint_description": "Sustained failed SSH logins, no success, classic brute force."
+  },
+  {
+    "id": "scenario_399_cron_job_completed_successfully",
+    "alert": {
+      "timestamp": "2026-09-09T20:09:26.664+0000",
+      "rule": {
+        "level": 2,
+        "description": "Cron job completed successfully.",
+        "id": "2901",
+        "mitre": {
+          "id": [],
+          "tactic": [],
+          "technique": []
+        },
+        "firedtimes": 1,
+        "mail": false,
+        "groups": [
+          "syslog",
+          "cron"
+        ],
+        "pci_dss": [
+          "10.2.5",
+          "10.2.2",
+          "10.6.1"
+        ],
+        "gpg13": [
+          "7.6",
+          "7.8",
+          "7.13"
+        ],
+        "gdpr": [
+          "IV_32.2"
+        ],
+        "hipaa": [
+          "164.312.b"
+        ],
+        "nist_800_53": [
+          "AU.14",
+          "AC.7",
+          "AC.6"
+        ],
+        "tsc": [
+          "CC6.8",
+          "CC7.2",
+          "CC7.3"
+        ]
+      },
+      "agent": {
+        "id": "004",
+        "name": "db-01",
+        "ip": "192.168.80.145"
+      },
+      "manager": {
+        "name": "wazuh.manager"
+      },
+      "id": "1743496088.23529",
+      "full_log": "CRON[12345]: (root) CMD (rsync -a /data /backup)",
+      "predecoder": {
+        "program_name": "cron",
+        "timestamp": "2026-09-11T14:22:25.648+0000"
+      },
+      "decoder": {
+        "parent": "cron",
+        "name": "cron"
+      },
+      "data": {
+        "command": "rsync -a /data /backup"
+      },
+      "location": "/var/log/syslog"
+    },
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "_hint_description": "Scheduled backup job, no anomaly."
+  },
+  {
+    "id": "scenario_335_integrity_checksum_changed_for_a_sensiti",
+    "alert": {
+      "timestamp": "2026-09-20T01:24:18.742+0000",
+      "rule": {
+        "level": 7,
+        "description": "Integrity checksum changed for a sensitive file.",
+        "id": "550",
+        "mitre": {
+          "id": [
+            "T1098"
+          ],
+          "tactic": [
+            "Persistence"
+          ],
+          "technique": [
+            "Account Manipulation"
+          ]
+        },
+        "firedtimes": 1,
+        "mail": false,
+        "groups": [
+          "syscheck",
+          "syscheck_entry_modified"
+        ],
+        "pci_dss": [
+          "10.2.5",
+          "10.2.2",
+          "10.6.1"
+        ],
+        "gpg13": [
+          "7.6",
+          "7.8",
+          "7.13"
+        ],
+        "gdpr": [
+          "IV_32.2"
+        ],
+        "hipaa": [
+          "164.312.b"
+        ],
+        "nist_800_53": [
+          "AU.14",
+          "AC.7",
+          "AC.6"
+        ],
+        "tsc": [
+          "CC6.8",
+          "CC7.2",
+          "CC7.3"
+        ]
+      },
+      "agent": {
+        "id": "001",
+        "name": "wazuh-server",
+        "ip": "192.168.80.1"
+      },
+      "manager": {
+        "name": "wazuh.manager"
+      },
+      "id": "1775031958.33995",
+      "full_log": "File '/etc/sudoers' checksum changed, modified by uid mapped to 'deploy'",
+      "predecoder": {
+        "program_name": "syscheck",
+        "timestamp": "2026-09-08T11:25:31.670+0000"
+      },
+      "decoder": {
+        "parent": "syscheck",
+        "name": "syscheck"
+      },
+      "data": {
+        "file": "/etc/sudoers",
+        "user": "deploy"
+      },
+      "location": "syscheck"
+    },
+    "ground_truth_verdict": "NEEDS INVESTIGATION",
+    "_hint_description": "Sensitive config file changed with no associated change record."
+  },
+  {
+    "id": "scenario_350_port_scan_detected_nmap_signature",
+    "alert": {
+      "timestamp": "2026-09-07T22:50:31.270+0000",
+      "rule": {
+        "level": 8,
+        "description": "Port scan detected (nmap signature).",
+        "id": "40101",
+        "mitre": {
+          "id": [
+            "T1046"
+          ],
+          "tactic": [
+            "Discovery"
+          ],
+          "technique": [
+            "Network Service Discovery"
+          ]
+        },
+        "firedtimes": 1,
+        "mail": false,
+        "groups": [
+          "ids",
+          "recon"
+        ],
+        "pci_dss": [
+          "10.2.5",
+          "10.2.2",
+          "10.6.1"
+        ],
+        "gpg13": [
+          "7.6",
+          "7.8",
+          "7.13"
+        ],
+        "gdpr": [
+          "IV_32.2"
+        ],
+        "hipaa": [
+          "164.312.b"
+        ],
+        "nist_800_53": [
+          "AU.14",
+          "AC.7",
+          "AC.6"
+        ],
+        "tsc": [
+          "CC6.8",
+          "CC7.2",
+          "CC7.3"
+        ]
+      },
+      "agent": {
+        "id": "002",
+        "name": "kali",
+        "ip": "192.168.80.129"
+      },
+      "manager": {
+        "name": "wazuh.manager"
+      },
+      "id": "1762314252.16564",
+      "full_log": "nmap scan signature: 29983 ports probed from 66.130.37.9 in under 60s",
+      "predecoder": {
+        "program_name": "custom-nmap-decoder",
+        "timestamp": "2026-09-20T13:54:54.895+0000"
+      },
+      "decoder": {
+        "parent": "custom-nmap-decoder",
+        "name": "nmap-scan"
+      },
+      "data": {
+        "srcip": "66.130.37.9",
+        "ports_scanned": 29983
+      },
+      "location": "/var/log/suricata/eve.json"
+    },
+    "ground_truth_verdict": "TRUE POSITIVE",
+    "_hint_description": "Aggressive port scan signature."
+  },
+  {
+    "id": "scenario_218_sshd_authentication_success",
+    "alert": {
+      "timestamp": "2026-09-11T10:46:40.173+0000",
+      "rule": {
+        "level": 3,
+        "description": "sshd: authentication success.",
+        "id": "5715",
+        "mitre": {
+          "id": [],
+          "tactic": [],
+          "technique": []
+        },
+        "firedtimes": 1,
+        "mail": false,
+        "groups": [
+          "authentication_success",
+          "syslog",
+          "sshd"
+        ],
+        "pci_dss": [
+          "10.2.5",
+          "10.2.2",
+          "10.6.1"
+        ],
+        "gpg13": [
+          "7.6",
+          "7.8",
+          "7.13"
+        ],
+        "gdpr": [
+          "IV_32.2"
+        ],
+        "hipaa": [
+          "164.312.b"
+        ],
+        "nist_800_53": [
+          "AU.14",
+          "AC.7",
+          "AC.6"
+        ],
+        "tsc": [
+          "CC6.8",
+          "CC7.2",
+          "CC7.3"
+        ]
+      },
+      "agent": {
+        "id": "004",
+        "name": "db-01",
+        "ip": "192.168.80.145"
+      },
+      "manager": {
+        "name": "wazuh.manager"
+      },
+      "id": "1718784915.81636",
+      "full_log": "sshd[8550]: Accepted publickey for utkarsh from 192.168.32.197 port 12049 ssh2",
+      "predecoder": {
+        "program_name": "sshd",
+        "timestamp": "2026-09-14T13:59:56.657+0000"
+      },
+      "decoder": {
+        "parent": "sshd",
+        "name": "sshd"
+      },
+      "data": {
+        "srcip": "192.168.32.197",
+        "dstuser": "utkarsh"
+      },
+      "location": "/var/log/auth.log"
+    },
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "_hint_description": "Normal SSH login from a known internal IP, single attempt."
+  },
+  {
+    "id": "scenario_101_unauthorized_sudo_attempt_user_not_in_su",
+    "alert": {
+      "timestamp": "2026-09-13T15:23:37.367+0000",
+      "rule": {
+        "level": 13,
+        "description": "Unauthorized sudo attempt, user not in sudoers.",
+        "id": "5401",
+        "mitre": {
+          "id": [
+            "T1548.003"
+          ],
+          "tactic": [
+            "Privilege Escalation",
+            "Defense Evasion"
+          ],
+          "technique": [
+            "Sudo and Sudo Caching"
+          ]
+        },
+        "firedtimes": 1,
+        "mail": true,
+        "groups": [
+          "syslog",
+          "sudo"
+        ],
+        "pci_dss": [
+          "10.2.5",
+          "10.2.2",
+          "10.6.1"
+        ],
+        "gpg13": [
+          "7.6",
+          "7.8",
+          "7.13"
+        ],
+        "gdpr": [
+          "IV_32.2"
+        ],
+        "hipaa": [
+          "164.312.b"
+        ],
+        "nist_800_53": [
+          "AU.14",
+          "AC.7",
+          "AC.6"
+        ],
+        "tsc": [
+          "CC6.8",
+          "CC7.2",
+          "CC7.3"
+        ]
+      },
+      "agent": {
+        "id": "003",
+        "name": "web-01",
+        "ip": "192.168.80.140"
+      },
+      "manager": {
+        "name": "wazuh.manager"
+      },
+      "id": "1708126895.62184",
+      "full_log": "sudo: postgres : user NOT in sudoers ; TTY=pts/0 ; PWD=/home/postgres ; USER=root ; COMMAND=/bin/bash",
+      "predecoder": {
+        "program_name": "sudo",
+        "timestamp": "2026-09-18T04:40:04.971+0000"
+      },
+      "decoder": {
+        "parent": "sudo",
+        "name": "sudo"
+      },
+      "data": {
+        "srcuser": "postgres",
+        "dstuser": "root",
+        "command": "/bin/bash"
+      },
+      "location": "/var/log/auth.log"
+    },
+    "ground_truth_verdict": "TRUE POSITIVE",
+    "_hint_description": "Sudo attempt by a user outside the sudoers policy."
+  },
+  {
+    "id": "scenario_200_ssh_brute_force_attack",
+    "alert": {
+      "timestamp": "2026-09-15T13:41:52.059+0000",
+      "rule": {
+        "level": 10,
+        "description": "SSH brute force attack.",
+        "id": "5712",
+        "mitre": {
+          "id": [
+            "T1110.001"
+          ],
+          "tactic": [
+            "Credential Access"
+          ],
+          "technique": [
+            "Brute Force: Password Guessing"
+          ]
+        },
+        "firedtimes": 252,
+        "mail": false,
+        "groups": [
+          "authentication_failures",
+          "syslog",
+          "sshd"
+        ],
+        "pci_dss": [
+          "10.2.5",
+          "10.2.2",
+          "10.6.1"
+        ],
+        "gpg13": [
+          "7.6",
+          "7.8",
+          "7.13"
+        ],
+        "gdpr": [
+          "IV_32.2"
+        ],
+        "hipaa": [
+          "164.312.b"
+        ],
+        "nist_800_53": [
+          "AU.14",
+          "AC.7",
+          "AC.6"
+        ],
+        "tsc": [
+          "CC6.8",
+          "CC7.2",
+          "CC7.3"
+        ]
+      },
+      "agent": {
+        "id": "001",
+        "name": "wazuh-server",
+        "ip": "192.168.80.1"
+      },
+      "manager": {
+        "name": "wazuh.manager"
+      },
+      "id": "1775000490.70604",
+      "full_log": "sshd[3161]: Failed password for test from 131.167.245.134 port 34660 ssh2",
+      "predecoder": {
+        "program_name": "sshd",
+        "timestamp": "2026-09-12T08:32:29.740+0000"
+      },
+      "decoder": {
+        "parent": "sshd",
+        "name": "sshd"
+      },
+      "data": {
+        "srcip": "131.167.245.134",
+        "dstuser": "test",
+        "attempts": 252
+      },
+      "location": "/var/log/auth.log"
+    },
+    "ground_truth_verdict": "TRUE POSITIVE",
+    "_hint_description": "Sustained failed SSH logins, no success, classic brute force."
+  },
+  {
+    "id": "scenario_279_ssh_brute_force_attack",
+    "alert": {
+      "timestamp": "2026-09-13T17:57:03.161+0000",
+      "rule": {
+        "level": 10,
+        "description": "SSH brute force attack.",
+        "id": "5712",
+        "mitre": {
+          "id": [
+            "T1110.001"
+          ],
+          "tactic": [
+            "Credential Access"
+          ],
+          "technique": [
+            "Brute Force: Password Guessing"
+          ]
+        },
+        "firedtimes": 48,
+        "mail": false,
+        "groups": [
+          "authentication_failures",
+          "syslog",
+          "sshd"
+        ],
+        "pci_dss": [
+          "10.2.5",
+          "10.2.2",
+          "10.6.1"
+        ],
+        "gpg13": [
+          "7.6",
+          "7.8",
+          "7.13"
+        ],
+        "gdpr": [
+          "IV_32.2"
+        ],
+        "hipaa": [
+          "164.312.b"
+        ],
+        "nist_800_53": [
+          "AU.14",
+          "AC.7",
+          "AC.6"
+        ],
+        "tsc": [
+          "CC6.8",
+          "CC7.2",
+          "CC7.3"
+        ]
+      },
+      "agent": {
+        "id": "003",
+        "name": "web-01",
+        "ip": "192.168.80.140"
+      },
+      "manager": {
+        "name": "wazuh.manager"
+      },
+      "id": "1734241100.23487",
+      "full_log": "sshd[9185]: Failed password for test from 128.3.134.250 port 57343 ssh2",
+      "predecoder": {
+        "program_name": "sshd",
+        "timestamp": "2026-09-09T13:08:17.233+0000"
+      },
+      "decoder": {
+        "parent": "sshd",
+        "name": "sshd"
+      },
+      "data": {
+        "srcip": "128.3.134.250",
+        "dstuser": "test",
+        "attempts": 48
+      },
+      "location": "/var/log/auth.log"
+    },
+    "ground_truth_verdict": "TRUE POSITIVE",
+    "_hint_description": "Sustained failed SSH logins, no success, classic brute force."
+  },
+  {
+    "id": "scenario_107_successful_sudo_to_root_executed",
+    "alert": {
+      "timestamp": "2026-09-09T17:35:57.702+0000",
+      "rule": {
+        "level": 3,
+        "description": "Successful sudo to ROOT executed.",
+        "id": "5402",
+        "mitre": {
+          "id": [
+            "T1548.003"
+          ],
+          "tactic": [
+            "Privilege Escalation",
+            "Defense Evasion"
+          ],
+          "technique": [
+            "Sudo and Sudo Caching"
+          ]
+        },
+        "firedtimes": 1,
+        "mail": false,
+        "groups": [
+          "syslog",
+          "sudo"
+        ],
+        "pci_dss": [
+          "10.2.5",
+          "10.2.2",
+          "10.6.1"
+        ],
+        "gpg13": [
+          "7.6",
+          "7.8",
+          "7.13"
+        ],
+        "gdpr": [
+          "IV_32.2"
+        ],
+        "hipaa": [
+          "164.312.b"
+        ],
+        "nist_800_53": [
+          "AU.14",
+          "AC.7",
+          "AC.6"
+        ],
+        "tsc": [
+          "CC6.8",
+          "CC7.2",
+          "CC7.3"
+        ]
+      },
+      "agent": {
+        "id": "001",
+        "name": "wazuh-server",
+        "ip": "192.168.80.1"
+      },
+      "manager": {
+        "name": "wazuh.manager"
+      },
+      "id": "1714490391.74260",
+      "full_log": "sudo:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/apt upgrade -y",
+      "predecoder": {
+        "program_name": "sudo",
+        "timestamp": "2026-09-11T14:17:43.075+0000"
+      },
+      "decoder": {
+        "parent": "sudo",
+        "name": "sudo",
+        "ftscomment": "First time user executed the sudo command"
+      },
+      "data": {
+        "srcuser": "kali",
+        "dstuser": "root",
+        "command": "/usr/bin/apt upgrade -y"
+      },
+      "location": "/var/log/auth.log"
+    },
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "_hint_description": "Routine authorized sudo command by a known user."
+  },
+  {
+    "id": "scenario_178_cron_job_completed_successfully",
+    "alert": {
+      "timestamp": "2026-09-15T13:38:31.377+0000",
+      "rule": {
+        "level": 2,
+        "description": "Cron job completed successfully.",
+        "id": "2901",
+        "mitre": {
+          "id": [],
+          "tactic": [],
+          "technique": []
+        },
+        "firedtimes": 1,
+        "mail": false,
+        "groups": [
+          "syslog",
+          "cron"
+        ],
+        "pci_dss": [
+          "10.2.5",
+          "10.2.2",
+          "10.6.1"
+        ],
+        "gpg13": [
+          "7.6",
+          "7.8",
+          "7.13"
+        ],
+        "gdpr": [
+          "IV_32.2"
+        ],
+        "hipaa": [
+          "164.312.b"
+        ],
+        "nist_800_53": [
+          "AU.14",
+          "AC.7",
+          "AC.6"
+        ],
+        "tsc": [
+          "CC6.8",
+          "CC7.2",
+          "CC7.3"
+        ]
+      },
+      "agent": {
+        "id": "003",
+        "name": "web-01",
+        "ip": "192.168.80.140"
+      },
+      "manager": {
+        "name": "wazuh.manager"
+      },
+      "id": "1744458225.98317",
+      "full_log": "CRON[12345]: (root) CMD (rsync -a /data /backup)",
+      "predecoder": {
+        "program_name": "cron",
+        "timestamp": "2026-09-20T01:49:07.597+0000"
+      },
+      "decoder": {
+        "parent": "cron",
+        "name": "cron"
+      },
+      "data": {
+        "command": "rsync -a /data /backup"
+      },
+      "location": "/var/log/syslog"
+    },
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "_hint_description": "Scheduled backup job, no anomaly."
+  },
+  {
+    "id": "scenario_020_unauthorized_sudo_attempt_user_not_in_su",
+    "alert": {
+      "timestamp": "2026-09-20T17:07:55.856+0000",
+      "rule": {
+        "level": 13,
+        "description": "Unauthorized sudo attempt, user not in sudoers.",
+        "id": "5401",
+        "mitre": {
+          "id": [
+            "T1548.003"
+          ],
+          "tactic": [
+            "Privilege Escalation",
+            "Defense Evasion"
+          ],
+          "technique": [
+            "Sudo and Sudo Caching"
+          ]
+        },
+        "firedtimes": 1,
+        "mail": true,
+        "groups": [
+          "syslog",
+          "sudo"
+        ],
+        "pci_dss": [
+          "10.2.5",
+          "10.2.2",
+          "10.6.1"
+        ],
+        "gpg13": [
+          "7.6",
+          "7.8",
+          "7.13"
+        ],
+        "gdpr": [
+          "IV_32.2"
+        ],
+        "hipaa": [
+          "164.312.b"
+        ],
+        "nist_800_53": [
+          "AU.14",
+          "AC.7",
+          "AC.6"
+        ],
+        "tsc": [
+          "CC6.8",
+          "CC7.2",
+          "CC7.3"
+        ]
+      },
+      "agent": {
+        "id": "001",
+        "name": "wazuh-server",
+        "ip": "192.168.80.1"
+      },
+      "manager": {
+        "name": "wazuh.manager"
+      },
+      "id": "1701980765.22224",
+      "full_log": "sudo: oracle : user NOT in sudoers ; TTY=pts/0 ; PWD=/home/oracle ; USER=root ; COMMAND=/bin/bash",
+      "predecoder": {
+        "program_name": "sudo",
+        "timestamp": "2026-09-08T21:56:46.170+0000"
+      },
+      "decoder": {
+        "parent": "sudo",
+        "name": "sudo"
+      },
+      "data": {
+        "srcuser": "oracle",
+        "dstuser": "root",
+        "command": "/bin/bash"
+      },
+      "location": "/var/log/auth.log"
+    },
+    "ground_truth_verdict": "TRUE POSITIVE",
+    "_hint_description": "Sudo attempt by a user outside the sudoers policy."
+  },
+  {
+    "id": "scenario_300_sshd_authentication_success_outside_norm",
+    "alert": {
+      "timestamp": "2026-09-17T04:06:49.038+0000",
+      "rule": {
+        "level": 6,
+        "description": "sshd: authentication success outside normal hours.",
+        "id": "5715",
+        "mitre": {
+          "id": [],
+          "tactic": [],
+          "technique": []
+        },
+        "firedtimes": 1,
+        "mail": false,
+        "groups": [
+          "authentication_success",
+          "syslog",
+          "sshd"
+        ],
+        "pci_dss": [
+          "10.2.5",
+          "10.2.2",
+          "10.6.1"
+        ],
+        "gpg13": [
+          "7.6",
+          "7.8",
+          "7.13"
+        ],
+        "gdpr": [
+          "IV_32.2"
+        ],
+        "hipaa": [
+          "164.312.b"
+        ],
+        "nist_800_53": [
+          "AU.14",
+          "AC.7",
+          "AC.6"
+        ],
+        "tsc": [
+          "CC6.8",
+          "CC7.2",
+          "CC7.3"
+        ]
+      },
+      "agent": {
+        "id": "002",
+        "name": "kali",
+        "ip": "192.168.80.129"
+      },
+      "manager": {
+        "name": "wazuh.manager"
+      },
+      "id": "1712114140.17362",
+      "full_log": "sshd[9064]: Accepted publickey for deploy from 192.168.72.38 port 36552 ssh2 at 03:47",
+      "predecoder": {
+        "program_name": "sshd",
+        "timestamp": "2026-09-18T15:41:01.020+0000"
+      },
+      "decoder": {
+        "parent": "sshd",
+        "name": "sshd"
+      },
+      "data": {
+        "srcip": "192.168.72.38",
+        "dstuser": "deploy"
+      },
+      "location": "/var/log/auth.log"
+    },
+    "ground_truth_verdict": "NEEDS INVESTIGATION",
+    "_hint_description": "Valid credentials but login timing is anomalous for this user."
+  },
+  {
+    "id": "scenario_390_sshd_authentication_success_from_unseen",
+    "alert": {
+      "timestamp": "2026-09-12T21:55:48.291+0000",
+      "rule": {
+        "level": 7,
+        "description": "sshd: authentication success from unseen external IP.",
+        "id": "5715",
+        "mitre": {
+          "id": [
+            "T1078"
+          ],
+          "tactic": [
+            "Defense Evasion",
+            "Persistence"
+          ],
+          "technique": [
+            "Valid Accounts"
+          ]
+        },
+        "firedtimes": 1,
+        "mail": false,
+        "groups": [
+          "authentication_success",
+          "syslog",
+          "sshd"
+        ],
+        "pci_dss": [
+          "10.2.5",
+          "10.2.2",
+          "10.6.1"
+        ],
+        "gpg13": [
+          "7.6",
+          "7.8",
+          "7.13"
+        ],
+        "gdpr": [
+          "IV_32.2"
+        ],
+        "hipaa": [
+          "164.312.b"
+        ],
+        "nist_800_53": [
+          "AU.14",
+          "AC.7",
+          "AC.6"
+        ],
+        "tsc": [
+          "CC6.8",
+          "CC7.2",
+          "CC7.3"
+        ]
+      },
+      "agent": {
+        "id": "003",
+        "name": "web-01",
+        "ip": "192.168.80.140"
+      },
+      "manager": {
+        "name": "wazuh.manager"
+      },
+      "id": "1783150000.19149",
+      "full_log": "sshd[3100]: Accepted publickey for neeraj from 125.184.130.160 port 45018 ssh2",
+      "predecoder": {
+        "program_name": "sshd",
+        "timestamp": "2026-09-09T03:48:06.497+0000"
+      },
+      "decoder": {
+        "parent": "sshd",
+        "name": "sshd"
+      },
+      "data": {
+        "srcip": "125.184.130.160",
+        "dstuser": "neeraj"
+      },
+      "location": "/var/log/auth.log"
+    },
+    "ground_truth_verdict": "NEEDS INVESTIGATION",
+    "_hint_description": "Legitimate account logging in from a previously unseen external IP."
+  },
+  {
+    "id": "scenario_194_port_scan_detected_nmap_signature",
+    "alert": {
+      "timestamp": "2026-09-17T08:03:01.006+0000",
+      "rule": {
+        "level": 8,
+        "description": "Port scan detected (nmap signature).",
+        "id": "40101",
+        "mitre": {
+          "id": [
+            "T1046"
+          ],
+          "tactic": [
+            "Discovery"
+          ],
+          "technique": [
+            "Network Service Discovery"
+          ]
+        },
+        "firedtimes": 1,
+        "mail": false,
+        "groups": [
+          "ids",
+          "recon"
+        ],
+        "pci_dss": [
+          "10.2.5",
+          "10.2.2",
+          "10.6.1"
+        ],
+        "gpg13": [
+          "7.6",
+          "7.8",
+          "7.13"
+        ],
+        "gdpr": [
+          "IV_32.2"
+        ],
+        "hipaa": [
+          "164.312.b"
+        ],
+        "nist_800_53": [
+          "AU.14",
+          "AC.7",
+          "AC.6"
+        ],
+        "tsc": [
+          "CC6.8",
+          "CC7.2",
+          "CC7.3"
+        ]
+      },
+      "agent": {
+        "id": "002",
+        "name": "kali",
+        "ip": "192.168.80.129"
+      },
+      "manager": {
+        "name": "wazuh.manager"
+      },
+      "id": "1735002007.60275",
+      "full_log": "nmap scan signature: 31340 ports probed from 48.77.210.25 in under 60s",
+      "predecoder": {
+        "program_name": "custom-nmap-decoder",
+        "timestamp": "2026-09-18T12:57:20.976+0000"
+      },
+      "decoder": {
+        "parent": "custom-nmap-decoder",
+        "name": "nmap-scan"
+      },
+      "data": {
+        "srcip": "48.77.210.25",
+        "ports_scanned": 31340
+      },
+      "location": "/var/log/suricata/eve.json"
+    },
+    "ground_truth_verdict": "TRUE POSITIVE",
+    "_hint_description": "Aggressive port scan signature."
+  },
+  {
+    "id": "scenario_307_multiple_ssh_authentication_failures_fol",
+    "alert": {
+      "timestamp": "2026-09-19T06:50:52.504+0000",
+      "rule": {
+        "level": 10,
+        "description": "Multiple SSH authentication failures followed by successful login.",
+        "id": "5715",
+        "mitre": {
+          "id": [
+            "T1110.001"
+          ],
+          "tactic": [
+            "Credential Access"
+          ],
+          "technique": [
+            "Brute Force: Password Guessing"
+          ]
+        },
+        "firedtimes": 390,
+        "mail": false,
+        "groups": [
+          "authentication_failures",
+          "syslog",
+          "sshd"
+        ],
+        "pci_dss": [
+          "10.2.5",
+          "10.2.2",
+          "10.6.1"
+        ],
+        "gpg13": [
+          "7.6",
+          "7.8",
+          "7.13"
+        ],
+        "gdpr": [
+          "IV_32.2"
+        ],
+        "hipaa": [
+          "164.312.b"
+        ],
+        "nist_800_53": [
+          "AU.14",
+          "AC.7",
+          "AC.6"
+        ],
+        "tsc": [
+          "CC6.8",
+          "CC7.2",
+          "CC7.3"
+        ]
+      },
+      "agent": {
+        "id": "004",
+        "name": "db-01",
+        "ip": "192.168.80.145"
+      },
+      "manager": {
+        "name": "wazuh.manager"
+      },
+      "id": "1750829941.56036",
+      "full_log": "sshd[7875]: Accepted password for test from 13.83.100.75 port 64535 ssh2 (after 390 prior failures)",
+      "predecoder": {
+        "program_name": "sshd",
+        "timestamp": "2026-09-14T10:39:17.848+0000"
+      },
+      "decoder": {
+        "parent": "sshd",
+        "name": "sshd"
+      },
+      "data": {
+        "srcip": "13.83.100.75",
+        "dstuser": "test",
+        "attempts": 390
+      },
+      "location": "/var/log/auth.log"
+    },
+    "ground_truth_verdict": "TRUE POSITIVE",
+    "_hint_description": "SSH brute force succeeded after repeated failures."
+  },
+  {
+    "id": "scenario_195_sshd_authentication_success",
+    "alert": {
+      "timestamp": "2026-09-16T20:23:55.063+0000",
+      "rule": {
+        "level": 3,
+        "description": "sshd: authentication success.",
+        "id": "5715",
+        "mitre": {
+          "id": [],
+          "tactic": [],
+          "technique": []
+        },
+        "firedtimes": 1,
+        "mail": false,
+        "groups": [
+          "authentication_success",
+          "syslog",
+          "sshd"
+        ],
+        "pci_dss": [
+          "10.2.5",
+          "10.2.2",
+          "10.6.1"
+        ],
+        "gpg13": [
+          "7.6",
+          "7.8",
+          "7.13"
+        ],
+        "gdpr": [
+          "IV_32.2"
+        ],
+        "hipaa": [
+          "164.312.b"
+        ],
+        "nist_800_53": [
+          "AU.14",
+          "AC.7",
+          "AC.6"
+        ],
+        "tsc": [
+          "CC6.8",
+          "CC7.2",
+          "CC7.3"
+        ]
+      },
+      "agent": {
+        "id": "001",
+        "name": "wazuh-server",
+        "ip": "192.168.80.1"
+      },
+      "manager": {
+        "name": "wazuh.manager"
+      },
+      "id": "1789628735.25495",
+      "full_log": "sshd[5285]: Accepted publickey for svc_backup from 192.168.38.151 port 43863 ssh2",
+      "predecoder": {
+        "program_name": "sshd",
+        "timestamp": "2026-09-15T11:37:25.415+0000"
+      },
+      "decoder": {
+        "parent": "sshd",
+        "name": "sshd"
+      },
+      "data": {
+        "srcip": "192.168.38.151",
+        "dstuser": "svc_backup"
+      },
+      "location": "/var/log/auth.log"
+    },
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "_hint_description": "Normal SSH login from a known internal IP, single attempt."
+  },
+  {
+    "id": "scenario_333_cron_job_completed_successfully",
+    "alert": {
+      "timestamp": "2026-09-17T23:24:17.414+0000",
+      "rule": {
+        "level": 2,
+        "description": "Cron job completed successfully.",
+        "id": "2901",
+        "mitre": {
+          "id": [],
+          "tactic": [],
+          "technique": []
+        },
+        "firedtimes": 1,
+        "mail": false,
+        "groups": [
+          "syslog",
+          "cron"
+        ],
+        "pci_dss": [
+          "10.2.5",
+          "10.2.2",
+          "10.6.1"
+        ],
+        "gpg13": [
+          "7.6",
+          "7.8",
+          "7.13"
+        ],
+        "gdpr": [
+          "IV_32.2"
+        ],
+        "hipaa": [
+          "164.312.b"
+        ],
+        "nist_800_53": [
+          "AU.14",
+          "AC.7",
+          "AC.6"
+        ],
+        "tsc": [
+          "CC6.8",
+          "CC7.2",
+          "CC7.3"
+        ]
+      },
+      "agent": {
+        "id": "003",
+        "name": "web-01",
+        "ip": "192.168.80.140"
+      },
+      "manager": {
+        "name": "wazuh.manager"
+      },
+      "id": "1752113377.14629",
+      "full_log": "CRON[12345]: (root) CMD (rsync -a /data /backup)",
+      "predecoder": {
+        "program_name": "cron",
+        "timestamp": "2026-09-13T05:05:18.835+0000"
+      },
+      "decoder": {
+        "parent": "cron",
+        "name": "cron"
+      },
+      "data": {
+        "command": "rsync -a /data /backup"
+      },
+      "location": "/var/log/syslog"
+    },
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "_hint_description": "Scheduled backup job, no anomaly."
+  },
+  {
+    "id": "scenario_155_nikto_web_scanner_user_agent_detected",
+    "alert": {
+      "timestamp": "2026-09-10T18:53:34.370+0000",
+      "rule": {
+        "level": 9,
+        "description": "Nikto web scanner user-agent detected.",
+        "id": "31151",
+        "mitre": {
+          "id": [
+            "T1595.002"
+          ],
+          "tactic": [
+            "Reconnaissance"
+          ],
+          "technique": [
+            "Active Scanning: Vulnerability Scanning"
+          ]
+        },
+        "firedtimes": 1,
+        "mail": false,
+        "groups": [
+          "web",
+          "attacks"
+        ],
+        "pci_dss": [
+          "10.2.5",
+          "10.2.2",
+          "10.6.1"
+        ],
+        "gpg13": [
+          "7.6",
+          "7.8",
+          "7.13"
+        ],
+        "gdpr": [
+          "IV_32.2"
+        ],
+        "hipaa": [
+          "164.312.b"
+        ],
+        "nist_800_53": [
+          "AU.14",
+          "AC.7",
+          "AC.6"
+        ],
+        "tsc": [
+          "CC6.8",
+          "CC7.2",
+          "CC7.3"
+        ]
+      },
+      "agent": {
+        "id": "002",
+        "name": "kali",
+        "ip": "192.168.80.129"
+      },
+      "manager": {
+        "name": "wazuh.manager"
+      },
+      "id": "1751385847.84349",
+      "full_log": "18.54.52.165 - - [access] \"GET /wp-login.php HTTP/1.1\" 404 - \"-\" \"Mozilla/5.00 (Nikto/2.5.0)\"",
+      "predecoder": {
+        "program_name": "web-accesslog",
+        "timestamp": "2026-09-21T13:20:37.695+0000"
+      },
+      "decoder": {
+        "parent": "web-accesslog",
+        "name": "web-accesslog"
+      },
+      "data": {
+        "srcip": "18.54.52.165",
+        "user_agent": "Nikto/2.5.0"
+      },
+      "location": "/var/log/nginx/access.log"
+    },
+    "ground_truth_verdict": "TRUE POSITIVE",
+    "_hint_description": "Vulnerability scanner user-agent against web app."
+  },
+  {
+    "id": "scenario_013_port_scan_detected_nmap_signature",
+    "alert": {
+      "timestamp": "2026-09-20T13:41:31.969+0000",
+      "rule": {
+        "level": 8,
+        "description": "Port scan detected (nmap signature).",
+        "id": "40101",
+        "mitre": {
+          "id": [
+            "T1046"
+          ],
+          "tactic": [
+            "Discovery"
+          ],
+          "technique": [
+            "Network Service Discovery"
+          ]
+        },
+        "firedtimes": 1,
+        "mail": false,
+        "groups": [
+          "ids",
+          "recon"
+        ],
+        "pci_dss": [
+          "10.2.5",
+          "10.2.2",
+          "10.6.1"
+        ],
+        "gpg13": [
+          "7.6",
+          "7.8",
+          "7.13"
+        ],
+        "gdpr": [
+          "IV_32.2"
+        ],
+        "hipaa": [
+          "164.312.b"
+        ],
+        "nist_800_53": [
+          "AU.14",
+          "AC.7",
+          "AC.6"
+        ],
+        "tsc": [
+          "CC6.8",
+          "CC7.2",
+          "CC7.3"
+        ]
+      },
+      "agent": {
+        "id": "003",
+        "name": "web-01",
+        "ip": "192.168.80.140"
+      },
+      "manager": {
+        "name": "wazuh.manager"
+      },
+      "id": "1710570592.21226",
+      "full_log": "nmap scan signature: 15742 ports probed from 93.236.78.181 in under 60s",
+      "predecoder": {
+        "program_name": "custom-nmap-decoder",
+        "timestamp": "2026-09-11T21:22:15.778+0000"
+      },
+      "decoder": {
+        "parent": "custom-nmap-decoder",
+        "name": "nmap-scan"
+      },
+      "data": {
+        "srcip": "93.236.78.181",
+        "ports_scanned": 15742
+      },
+      "location": "/var/log/suricata/eve.json"
+    },
+    "ground_truth_verdict": "TRUE POSITIVE",
+    "_hint_description": "Aggressive port scan signature."
+  },
+  {
+    "id": "scenario_123_sshd_authentication_success",
+    "alert": {
+      "timestamp": "2026-09-16T12:23:49.405+0000",
+      "rule": {
+        "level": 3,
+        "description": "sshd: authentication success.",
+        "id": "5715",
+        "mitre": {
+          "id": [],
+          "tactic": [],
+          "technique": []
+        },
+        "firedtimes": 1,
+        "mail": false,
+        "groups": [
+          "authentication_success",
+          "syslog",
+          "sshd"
+        ],
+        "pci_dss": [
+          "10.2.5",
+          "10.2.2",
+          "10.6.1"
+        ],
+        "gpg13": [
+          "7.6",
+          "7.8",
+          "7.13"
+        ],
+        "gdpr": [
+          "IV_32.2"
+        ],
+        "hipaa": [
+          "164.312.b"
+        ],
+        "nist_800_53": [
+          "AU.14",
+          "AC.7",
+          "AC.6"
+        ],
+        "tsc": [
+          "CC6.8",
+          "CC7.2",
+          "CC7.3"
+        ]
+      },
+      "agent": {
+        "id": "002",
+        "name": "kali",
+        "ip": "192.168.80.129"
+      },
+      "manager": {
+        "name": "wazuh.manager"
+      },
+      "id": "1741644346.54500",
+      "full_log": "sshd[8138]: Accepted publickey for kali from 192.168.11.113 port 39616 ssh2",
+      "predecoder": {
+        "program_name": "sshd",
+        "timestamp": "2026-09-18T21:14:31.078+0000"
+      },
+      "decoder": {
+        "parent": "sshd",
+        "name": "sshd"
+      },
+      "data": {
+        "srcip": "192.168.11.113",
+        "dstuser": "kali"
+      },
+      "location": "/var/log/auth.log"
+    },
+    "ground_truth_verdict": "FALSE POSITIVE",
+    "_hint_description": "Normal SSH login from a known internal IP, single attempt."
+  }
+]
