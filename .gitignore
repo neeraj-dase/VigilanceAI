@@ -44,3 +44,7 @@ siem/forwarder.pid
 *.log
 *.sqlite3
 .env
+
+*.rej
+*.backup
+.step*_backup*
