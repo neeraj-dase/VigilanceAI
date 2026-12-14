@@ -37,3 +37,10 @@ __pycache__/
 vigilance.log
 siem/forwarder.log
 siem/forwarder.pid
+
+# secrets, keys, logs, local databases
+*.pem
+*.key
+*.log
+*.sqlite3
+.env
