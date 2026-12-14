@@ -48,3 +48,4 @@ siem/forwarder.pid
 *.rej
 *.backup
 .step*_backup*
+wazuh.yml
